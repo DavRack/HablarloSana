@@ -13,6 +13,14 @@
 		<a href="/landingpage" class="back-link">← Volver al inicio</a>
 		
 		<div class="content">
+			<div class="photo-container">
+				<img 
+					src="/872B0F52-2CD5-4A38-86B6-5DC443879EFB.jpg" 
+					alt="Valentina G. R." 
+					class="profile-photo" 
+					loading="lazy" 
+				/>
+			</div>
 			{#each aboutMe as paragraph}
 				<p>{paragraph}</p>
 			{/each}
@@ -50,6 +58,19 @@
 		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
 		backdrop-filter: blur(10px);
 		-webkit-backdrop-filter: blur(10px);
+	}
+	.photo-container {
+		display: flex;
+		justify-content: center;
+		margin-bottom: 2rem;
+	}
+	.profile-photo {
+		width: 100%;
+		max-width: 250px;
+		height: auto;
+		border-radius: var(--radius-md, 16px);
+		box-shadow: var(--shadow-md, 0 10px 15px rgba(75, 88, 116, 0.08));
+		border: 4px solid #ffffff;
 	}
 	p { 
 		margin-bottom: 1rem; 

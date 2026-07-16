@@ -46,6 +46,22 @@
 			<!-- Social Icons -->
 			<div class="social-icons">
 				<a
+					href="https://wa.me/{contactInfo.whatsapp.phoneNumber}?text={encodeURIComponent(
+						contactInfo.whatsapp.message
+					)}"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="social-icon whatsapp-icon"
+					aria-label="WhatsApp"
+				>
+					<svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24">
+						<path
+							d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"
+						/>
+					</svg>
+				</a>
+
+				<a
 					href={contactInfo.instagram.link}
 					target="_blank"
 					rel="noopener noreferrer"
@@ -82,40 +98,21 @@
 				</a>
 			</div>
 
-			<!-- WhatsApp / Reserva tu cita -->
+			<!-- Reserva tu cita -->
 			<a
-				href="https://wa.me/{contactInfo.whatsapp.phoneNumber}?text={encodeURIComponent(
-					contactInfo.whatsapp.message
-				)}"
+				href="https://heiko.app/link/6bmlq7q4u54WE"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="link-card primary-card glass-panel"
+				class="link-card glass-panel"
 			>
 				<div class="card-content">
-					<div class="icon whatsapp-icon">
+					<div class="icon calendar-icon">
 						<svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24">
-							<path
-								d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"
-							/>
+							<path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2zm-7 5h5v5h-5z"/>
 						</svg>
 					</div>
 					<div class="text">
 						<h3>Reserva tu cita</h3>
-					</div>
-				</div>
-			</a>
-
-			<!-- FAQ -->
-			<!-- ponytail: reused existing card component, standard link to zero-js route -->
-			<a href="/FAQ" data-sveltekit-preload-code="eager" class="link-card glass-panel">
-				<div class="card-content">
-					<div class="icon faq-icon">
-						<svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24">
-							<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
-						</svg>
-					</div>
-					<div class="text">
-						<h3>Preguntas Frecuentes</h3>
 					</div>
 				</div>
 			</a>
@@ -130,6 +127,22 @@
 					</div>
 					<div class="text">
 						<h3>Sobre Mí</h3>
+					</div>
+				</div>
+			</a>
+
+
+			<!-- FAQ -->
+			<!-- ponytail: reused existing card component, standard link to zero-js route -->
+			<a href="/FAQ" data-sveltekit-preload-code="eager" class="link-card glass-panel">
+				<div class="card-content">
+					<div class="icon faq-icon">
+						<svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24">
+							<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+						</svg>
+					</div>
+					<div class="text">
+						<h3>Preguntas Frecuentes</h3>
 					</div>
 				</div>
 			</a>
@@ -265,34 +278,15 @@
 		overflow: hidden;
 	}
 
-	.link-card::before {
-		content: '';
-		position: absolute;
-		top: 0;
-		left: 0;
-		width: 4px;
-		height: 100%;
-		background: transparent;
-		transition: var(--transition);
-	}
-
 	.link-card:hover {
 		transform: translateY(-4px);
 		box-shadow: var(--shadow-hover);
 		border-color: rgba(255, 255, 255, 0.8);
 	}
 
-	.link-card:hover::before {
-		background: var(--color-primary);
-	}
-
 	.primary-card {
 		border: 1px solid rgba(145, 162, 186, 0.4); /* Cool Steel border */
 		background: rgba(255, 255, 255, 0.85);
-	}
-
-	.primary-card:hover::before {
-		background: #25d366; /* WhatsApp brand color */
 	}
 
 	.card-content {
@@ -345,6 +339,12 @@
 		transform: translateY(-4px);
 	}
 
+	.social-icon.whatsapp-icon {
+		background: #25d366;
+		color: white;
+		box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+	}
+
 	.social-icon.instagram-icon {
 		background: linear-gradient(
 			45deg,
@@ -357,8 +357,13 @@
 		color: white;
 		box-shadow: 0 4px 12px rgba(220, 39, 67, 0.3);
 	}
-
 	.link-card:hover .icon.faq-icon {
+		background: var(--color-primary);
+		color: white;
+		box-shadow: 0 4px 12px rgba(20, 93, 160, 0.3);
+	}
+
+	.link-card:hover .icon.calendar-icon {
 		background: var(--color-primary);
 		color: white;
 		box-shadow: 0 4px 12px rgba(20, 93, 160, 0.3);
