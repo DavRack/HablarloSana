@@ -176,6 +176,12 @@
 			</a>
 
 		</section>
+
+		<footer class="legal-footer">
+			<a href="/politica-de-datos" data-sveltekit-preload-code="eager">
+				Política de Tratamiento de Datos Personales
+			</a>
+		</footer>
 	</div>
 </main>
 
@@ -414,6 +420,24 @@
 		font-size: 0.95rem;
 		color: var(--color-text-muted);
 		margin: 0;
+	}
+
+	.legal-footer {
+		margin-top: 32px;
+		text-align: center;
+		animation: fadeInUp 0.8s ease-out 0.3s both;
+	}
+
+	.legal-footer a {
+		font-size: 0.85rem;
+		color: var(--color-text-muted);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+		transition: color 0.2s ease;
+	}
+
+	.legal-footer a:hover {
+		color: var(--color-primary);
 	}
 
 	/* Responsive tweaks */
